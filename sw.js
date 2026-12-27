@@ -1,5 +1,5 @@
 // 앱 껍데기(이 폴더의 파일)만 저장해 두는 서비스 워커. 점검 기록은 구글 쪽에서 매번 새로 불러옴.
-const C = 'dvc-shell-1';
+const C = 'dvc-shell-2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
